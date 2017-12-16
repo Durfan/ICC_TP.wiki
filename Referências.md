@@ -1,1 +1,1 @@
-http://www.kingcomputerservices.com/unix_101/shell_programming_and_simple_menus_part_1.htm
+King Computer Services, [Shell programming and simple menus](http://www.kingcomputerservices.com/unix_101/shell_programming_and_simple_menus_part_1.htm)
