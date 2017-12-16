@@ -1,2 +1,3 @@
-stack**overflow**, [tag:bash](https://stackoverflow.com/questions/tagged/bash)  
-King Computer Services, Shell programming and simple menus [http://www.kingcomputerservices.com/unix_101/](http://www.kingcomputerservices.com/unix_101/shell_programming_and_simple_menus_part_1.htm)
+SS64 - Command line reference [ss64.com](https://ss64.com/)  
+stack**overflow**, bash[tag] [stackoverflow.com](https://stackoverflow.com/questions/tagged/bash)  
+King Computer Services, "simple menus" [www.kingcomputerservices.com/unix_101/](http://www.kingcomputerservices.com/unix_101/shell_programming_and_simple_menus_part_1.htm)
