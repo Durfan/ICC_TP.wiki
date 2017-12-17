@@ -1,0 +1,2 @@
+Valendo 2 pontos extras. Cada membro deve criar um texto QR code em http://br.qr-code-generator.com/ explicando por que escolheu computação, colocar o nome ao final do texto e colocar a imagem na seção extra da documentação. As imagens devem ser coladas no formato 2x2, ou seja, duas lado a lado por linha (verifique com
+o fazer em LaTeX) :)
