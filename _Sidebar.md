@@ -8,3 +8,6 @@
 * [Implementação](https://github.com/Durfan/ICC_TP/wiki/3.-Implementa%C3%A7%C3%A3o)
 * [Considerações finais](https://github.com/Durfan/ICC_TP/wiki/4.-Considera%C3%A7%C3%B5es-finais)
 * [Extra](https://github.com/Durfan/ICC_TP/wiki/5.-Extra)
+
+***
+[Referências (Dev. TP)](https://github.com/Durfan/ICC_TP/wiki/Refer%C3%AAncias-(Dev.-TP))
