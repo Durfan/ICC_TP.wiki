@@ -2,12 +2,12 @@
 
 # TP2017 ICC
 
-* [Instruções gerais](https://github.com/Durfan/ICC_TP/wiki)
-* [Introdução](https://github.com/Durfan/ICC_TP/wiki/1.-Introdu%C3%A7%C3%A3o)
-* [Base de dados](https://github.com/Durfan/ICC_TP/wiki/2.-Base-de-dados)
-* [Implementação](https://github.com/Durfan/ICC_TP/wiki/3.-Implementa%C3%A7%C3%A3o)
-* [Considerações finais](https://github.com/Durfan/ICC_TP/wiki/4.-Considera%C3%A7%C3%B5es-finais)
-* [Extra](https://github.com/Durfan/ICC_TP/wiki/5.-Extra)
+1. [Instruções gerais](https://github.com/Durfan/ICC_TP/wiki)
+1. [Introdução](https://github.com/Durfan/ICC_TP/wiki/1.-Introdu%C3%A7%C3%A3o)
+1. [Base de dados](https://github.com/Durfan/ICC_TP/wiki/2.-Base-de-dados)
+1. [Implementação](https://github.com/Durfan/ICC_TP/wiki/3.-Implementa%C3%A7%C3%A3o)
+1. [Considerações finais](https://github.com/Durfan/ICC_TP/wiki/4.-Considera%C3%A7%C3%B5es-finais)
+1. [Extra](https://github.com/Durfan/ICC_TP/wiki/5.-Extra)
 
 ***
 [Referências (Dev. TP)](https://github.com/Durfan/ICC_TP/wiki/Refer%C3%AAncias-(Dev.-TP))
