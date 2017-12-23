@@ -2,7 +2,7 @@
 
 # TP2017 ICC
 
-* [Home](https://github.com/Durfan/ICC_TP/wiki)
+* [Instruções gerais](https://github.com/Durfan/ICC_TP/wiki)
 * [Introdução](https://github.com/Durfan/ICC_TP/wiki/1.-Introdu%C3%A7%C3%A3o)
 * [Base de dados](https://github.com/Durfan/ICC_TP/wiki/2.-Base-de-dados)
 * [Implementação](https://github.com/Durfan/ICC_TP/wiki/3.-Implementa%C3%A7%C3%A3o)
