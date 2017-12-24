@@ -1,5 +1,3 @@
-![](https://i.imgur.com/7IKJES7.png)
-
 # TP2017 ICC
 
 * [Instruções gerais](https://github.com/Durfan/ICC_TP/wiki)
@@ -10,4 +8,7 @@
 1. [Extra](https://github.com/Durfan/ICC_TP/wiki/5.-Extra)
 
 ***
-[Referências (Dev. TP)](https://github.com/Durfan/ICC_TP/wiki/Refer%C3%AAncias-(Dev.-TP))
+
+* [Referências (Dev. TP)](https://github.com/Durfan/ICC_TP/wiki/Refer%C3%AAncias-(Dev.-TP))
+
+![](https://i.imgur.com/7IKJES7.png)
