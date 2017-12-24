@@ -1,1 +1,1 @@
-UFSJ - COI01
+UFSJ - COI01 / Prof. Elverton Fazzion
